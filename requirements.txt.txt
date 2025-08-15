@@ -1,0 +1,6 @@
+flask==2.3.2
+requests==2.31.0
+python-binance==1.0.19
+ccxt==4.0.77
+hashlib
+
